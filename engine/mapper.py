@@ -580,6 +580,8 @@ def _split_overflow(raw: dict) -> list[dict]:
 
 def _short_master_name(name: str) -> str:
     name = (name or "").split(":")[0].strip()
+    # "Máster en X – Edición marzo 2027" -> el rótulo de la diapositiva lleva solo el nombre del máster
+    name = re.split(r"\s+[\u2013\u2014-]\s+Edici[oó]n\b", name)[0].strip()
     if name.lower().startswith("general"):
         return ""  # sin máster concreto: el kicker se deja en blanco
     if len(name) > 70:  # recorta en límite de palabra, nunca a mitad de una
