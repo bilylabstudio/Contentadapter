@@ -23,8 +23,13 @@
     },
     {
       "id": "cloud-ia",
-      "name": "Máster en Cloud Computing e IA",
+      "name": "Máster en Cloud Computing e IA – Edición octubre 2026",
       "forms_url": "https://docs.google.com/forms/d/e/1FAIpQLSei_fgkRg-0Oic08Nt0OI45ah9skTNJW1avV3IqX3lmFhIPtA/viewform?usp=dialog"
+    },
+    {
+      "id": "cloud-ia-marzo-2027",
+      "name": "Máster en Cloud Computing e IA – Edición marzo 2027",
+      "forms_url": "https://docs.google.com/forms/d/e/1FAIpQLSffCvjVl9-Is9PjW2szSk3KkBNER72KmNI2XW538S4ck7JoRg/viewform"
     },
     {
       "id": "marketing-sostenible",
@@ -33,8 +38,13 @@
     },
     {
       "id": "ia-comunicacion-medios",
-      "name": "Máster en Inteligencia Artificial en Comunicación y Medios",
+      "name": "Máster en Inteligencia Artificial en Comunicación y Medios – Edición octubre 2026",
       "forms_url": "https://docs.google.com/forms/d/e/1FAIpQLSc51mH4Y1PhslW_1x5kFz8ZqzRVoZCIHC25Qog15xp6bsxkHA/viewform?usp=dialog"
+    },
+    {
+      "id": "ia-comunicacion-medios-marzo-2027",
+      "name": "Máster en Inteligencia Artificial en Comunicación y Medios – Edición marzo 2027",
+      "forms_url": "https://docs.google.com/forms/d/e/1FAIpQLSefCojKrdq_T-G52QDVT0YaGulY_kVs1Vn-Qaq9VdTo5RiKmQ/viewform"
     },
     {
       "id": "transformacion-tecnologica",
